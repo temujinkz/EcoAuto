@@ -2,6 +2,8 @@
 
 Brand site for an EV automotive service. Built as a single‑page HTML landing page with hero video, service grid, gallery, and contact funnel.
 
+![EcoAuto landing page hero](docs/screenshot.jpg)
+
 ## Design
 
 - **Accent:** electric green (`#00ff88`) on a soft greyscale gradient body
